@@ -1,4 +1,4 @@
-## Olá, eu sou o Marco Petzold
+## Olá, eu sou o Marco
 
 Desenvolvedor Full Stack na **VMB Invest**, em Niterói, RJ. Construo sistemas internos de ponta a ponta: banco, servidor e tela.
 
@@ -8,7 +8,7 @@ Cuido de uma área inteira do sistema interno da VMB, do pedido do negócio até
 
 - **Funil comercial B2B:** um fluxo único do primeiro contato até o painel de metas, com permissões por papel direto no banco (RLS).
 - **Migração em ondas:** um painel de 73 mil linhas integrado ao sistema principal sem reescrever as telas.
-- **Performance medida:** bundle até 53% menor (de 253 KB para 118 KB) depois de dividir as consultas em 39 módulos.
+- **Performance medida:** a soma das telas da minha área caiu 49% (de 9,9 MB para 5,1 MB), com orçamento de peso automático para não voltar a engordar. [Ler o estudo de caso →](https://github.com/MarcoPetzold/otimizacao-frontend)
 
 ### Projetos pessoais
 
@@ -56,7 +56,7 @@ I own an entire area of VMB's internal system, from the business request to prod
 
 - **B2B sales funnel:** a single flow from first contact to the leadership goals dashboard, with role-based permissions enforced in the database (RLS).
 - **Incremental migration:** a 73k-line dashboard merged into the main system without rewriting its screens.
-- **Measured performance:** bundle up to 53% smaller (253 KB to 118 KB) after splitting queries into 39 modules.
+- **Measured performance:** my area's combined screens dropped 49% (9.9 MB to 5.1 MB), with automated size budgets so they don't grow back. [Read the case study →](https://github.com/MarcoPetzold/otimizacao-frontend)
 
 ### Side projects
 
