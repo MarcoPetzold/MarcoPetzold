@@ -1,4 +1,4 @@
-## Olá, eu sou o Marco
+## Olá, eu sou o Marco Petzold
 
 Desenvolvedor Full Stack na **VMB Invest**, em Niterói, RJ. Construo sistemas internos de ponta a ponta: banco, servidor e tela.
 
