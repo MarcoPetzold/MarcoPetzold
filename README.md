@@ -12,7 +12,6 @@ Cuido de uma área inteira do sistema interno da VMB, do pedido do negócio até
 
 ### Projetos pessoais
 
-- **[petzold1981.com.br](https://petzold1981.com.br):** e-commerce.
 - **evoluiax** *(descontinuado):* SaaS de postagem no Instagram. Gerava legenda, descrição e hashtags com base no nicho do perfil e escolhia músicas que combinavam com o conteúdo.
 
 ### Stack
@@ -60,7 +59,6 @@ I own an entire area of VMB's internal system, from the business request to prod
 
 ### Side projects
 
-- **[petzold1981.com.br](https://petzold1981.com.br):** e-commerce.
 - **evoluiax** *(discontinued):* an Instagram posting SaaS. It wrote captions, descriptions and hashtags based on the account's niche and picked music that matched the content.
 
 ### Languages
