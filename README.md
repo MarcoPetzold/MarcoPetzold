@@ -7,7 +7,6 @@ Desenvolvedor Full Stack na **VMB Invest**, em Niterói, RJ. Construo sistemas i
 Cuido de uma área inteira do sistema interno da VMB, do pedido do negócio até a produção. Alguns problemas que resolvi:
 
 - **Funil comercial B2B:** um fluxo único do primeiro contato até o painel de metas, com permissões por papel direto no banco (RLS).
-- **Análise de documentos com IA:** a IA propõe e a pessoa confirma. As regras críticas rodam em código, fora do prompt.
 - **Migração em ondas:** um painel de 73 mil linhas integrado ao sistema principal sem reescrever as telas.
 - **Performance medida:** bundle até 53% menor (de 253 KB para 118 KB) depois de dividir as consultas em 39 módulos.
 
@@ -56,7 +55,6 @@ Full Stack Developer at **VMB Invest**, based in Niterói, Brazil. I build inter
 I own an entire area of VMB's internal system, from the business request to production. Some problems I've solved:
 
 - **B2B sales funnel:** a single flow from first contact to the leadership goals dashboard, with role-based permissions enforced in the database (RLS).
-- **AI document analysis:** the AI proposes, a person confirms. Critical rules run in code, outside the prompt.
 - **Incremental migration:** a 73k-line dashboard merged into the main system without rewriting its screens.
 - **Measured performance:** bundle up to 53% smaller (253 KB to 118 KB) after splitting queries into 39 modules.
 
