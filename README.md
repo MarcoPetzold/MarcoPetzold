@@ -8,7 +8,7 @@ Cuido de uma área inteira do sistema interno da VMB, do pedido do negócio até
 
 - **Funil comercial B2B:** um fluxo único do primeiro contato até o painel de metas, com permissões por papel direto no banco (RLS).
 - **Migração em ondas:** um painel de 73 mil linhas integrado ao sistema principal sem reescrever as telas.
-- **Performance medida:** a soma das telas da minha área caiu 49% (de 9,9 MB para 5,1 MB), com orçamento de peso automático para não voltar a engordar. [Ler o estudo de caso →](https://github.com/MarcoPetzold/otimizacao-frontend)
+- **Performance:** reduzi em 49% o código carregado pelas telas da minha área, de 9,9 MB para 5,1 MB. [Estudo de caso](https://github.com/MarcoPetzold/otimizacao-frontend)
 
 ### Projetos pessoais
 
@@ -55,7 +55,7 @@ I own an entire area of VMB's internal system, from the business request to prod
 
 - **B2B sales funnel:** a single flow from first contact to the leadership goals dashboard, with role-based permissions enforced in the database (RLS).
 - **Incremental migration:** a 73k-line dashboard merged into the main system without rewriting its screens.
-- **Measured performance:** my area's combined screens dropped 49% (9.9 MB to 5.1 MB), with automated size budgets so they don't grow back. [Read the case study →](https://github.com/MarcoPetzold/otimizacao-frontend)
+- **Performance:** cut the code loaded by my area's screens by 49%, from 9.9 MB to 5.1 MB. [Case study](https://github.com/MarcoPetzold/otimizacao-frontend)
 
 ### Side projects
 
