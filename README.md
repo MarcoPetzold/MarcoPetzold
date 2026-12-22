@@ -9,6 +9,7 @@ Cuido de uma área inteira do sistema interno da VMB, do pedido do negócio até
 - **Funil comercial B2B:** um fluxo único do primeiro contato até o painel de metas, com permissões por papel direto no banco (RLS).
 - **Migração em ondas:** um painel de 73 mil linhas integrado ao sistema principal sem reescrever as telas.
 - **Performance:** reduzi em 49% o código carregado pelas telas da minha área, de 9,9 MB para 5,1 MB. [Estudo de caso](https://github.com/MarcoPetzold/otimizacao-frontend)
+- **Custo de banco:** removi a consulta mais cara da minha área, que gastava 4,5% do tempo do banco (cerca de 4 h por mês). [Estudo de caso](https://github.com/MarcoPetzold/consulta-cara-postgres)
 
 ### Projetos pessoais
 
@@ -56,6 +57,7 @@ I own an entire area of VMB's internal system, from the business request to prod
 - **B2B sales funnel:** a single flow from first contact to the leadership goals dashboard, with role-based permissions enforced in the database (RLS).
 - **Incremental migration:** a 73k-line dashboard merged into the main system without rewriting its screens.
 - **Performance:** cut the code loaded by my area's screens by 49%, from 9.9 MB to 5.1 MB. [Case study](https://github.com/MarcoPetzold/otimizacao-frontend)
+- **Database cost:** removed the most expensive query in my area, which took 4.5% of all database time (about 4 hours a month). [Case study](https://github.com/MarcoPetzold/consulta-cara-postgres)
 
 ### Side projects
 
